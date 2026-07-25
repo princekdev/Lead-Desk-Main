@@ -204,8 +204,8 @@ npm run dev      # nodemon, auto-restarts on change
 # or: npm start
 ```
 
-backend url : https://lead-desk-ln9k.onrender.com
-forntend url(live demo:): https://lead-desk-beta.vercel.app/
+backend url : https://lead-desk-main.onrender.com
+forntend url(live demo:): https://lead-desk-main.vercel.app/
 
 ### 3. Start the frontend
 
@@ -279,7 +279,7 @@ All "Private" routes require the `leaddesk_token` HTTP-only cookie set at login;
 
 1. Import the repo into Vercel, project root `client/`.
 2. Framework preset: **Vite**.
-3. Set `VITE_API_URL` to your deployed Render backend, e.g. `https://lead-desk-ln9k.onrender.com/api`.
+3. Set `VITE_API_URL` to your deployed Render backend, e.g. `https://lead-desk-main.onrender.com/api`.
 4. `client/vercel.json` is included to handle client-side routing (React Router) on refresh/direct links.
 
 ### Post-deploy checklist
